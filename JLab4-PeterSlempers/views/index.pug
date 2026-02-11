@@ -2,7 +2,9 @@ extends common/layout
 
 block layout-content 
   .main-content 
-    h1.page-title Testing Mongoose
-    each pet in pets
+    h1.page-title Lab4 Mongoose Movies
+    each movie in movies
       div 
-        h2 Put Movie Data Here
+        h2 #{movie.name}, 
+        p ESRB rating: #{movie.Rating}
+        div Directed by: #{movie.Director} (#{movie.genre})
